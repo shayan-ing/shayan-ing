@@ -3,9 +3,9 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=shayan-ing&label=Profile%20views&color=0e75b6&style=flat" alt="shayan-ing" /> </p>
 
-- 🌱 I’m currently learning **DSA And Data Science**
+- 🌱 I’m currently learning **Data Science**
 
-- 🔭 I’m currently preparing for **GATE 2026**
+- 🔭 I’m currently preparing for **Placements**
 
 - 💬 Ask me about **Data Sc. & Analysis**
   
