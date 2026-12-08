@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **Data Science**
 
-- 🔭 I’m currently preparing for **Placements**
+- 🔭 I’m currently preparing for **GATE**
 
 - 💬 Ask me about **Data Sc. & Analysis**
   
